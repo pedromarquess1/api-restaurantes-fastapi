@@ -20,7 +20,7 @@ Ele consiste em uma API desenvolvida com **FastAPI** que consome dados externos 
 ## Como rodar o projeto localmente
 
 1. Clone o repositório:
-    git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+    git clone https://github.com/pedromarquess1/api-restaurantes-fastapi.git
 
 2. Crie e ative o ambiente virtual:
     python -m venv venv
